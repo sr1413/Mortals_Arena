@@ -1,0 +1,33 @@
+<Window x:Class="GamingLobby.Client.LobbyWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gaming Lobby" Height="400" Width="600">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Welcome Label -->
+        <TextBlock x:Name="WelcomeText" 
+                   FontSize="16" 
+                   FontWeight="Bold" 
+                   Margin="0,0,0,10"/>
+
+        <!-- Room List -->
+        <ListBox x:Name="RoomListBox" 
+                 Grid.Row="1" 
+                 Margin="0,0,0,10"
+                 DisplayMemberPath="Name"/>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Refresh Rooms" Width="120" Margin="5,0" Click="RefreshRooms_Click"/>
+            <Button Content="Join Room" Width="100" Margin="5,0" Click="JoinRoom_Click"/>
+            <Button Content="Create Room" Width="100" Margin="5,0" Click="CreateRoom_Click"/>
+            <Button Content="Logout" Width="100" Margin="5,0" Click="Logout_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

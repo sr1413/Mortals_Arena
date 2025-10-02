@@ -1,0 +1,15 @@
+<Window x:Class="GamingLobby.ClientDuplex.PrivateChatWindowDuplex"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Private Chat" Height="400" Width="500">
+    <Grid Margin="10">
+        <GroupBox Header="Private Messages" HorizontalAlignment="Stretch" VerticalAlignment="Top" Height="250">
+            <ListBox x:Name="MessagesList"/>
+        </GroupBox>
+
+        <StackPanel Orientation="Horizontal" VerticalAlignment="Top" Margin="0,270,0,0">
+            <TextBox x:Name="MessageText" Width="350" Height="25"/>
+            <Button Content="Send" Width="75" Margin="10,0,0,0" Click="Send_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

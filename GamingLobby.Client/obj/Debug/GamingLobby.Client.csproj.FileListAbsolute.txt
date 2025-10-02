@@ -1,0 +1,47 @@
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Client.exe.config
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Client.exe
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Client.pdb
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Contracts.dll
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Contracts.pdb
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\ChatWindow.baml
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\LobbyWindow.baml
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\PrivateChatWindow.baml
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\ChatWindow.g.cs
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\LobbyWindow.g.cs
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\PrivateChatWindow.g.cs
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\App.g.cs
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client_MarkupCompile.cache
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.g.resources
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.Properties.Resources.resources
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLo.2B592627.Up2Date
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.exe
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.pdb
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Client.exe.config
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Client.exe
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Client.pdb
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Contracts.dll
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\bin\Debug\GamingLobby.Contracts.pdb
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\ChatWindow.baml
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\LobbyWindow.baml
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\PrivateChatWindow.baml
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\ChatWindow.g.cs
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\LobbyWindow.g.cs
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\PrivateChatWindow.g.cs
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\App.g.cs
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client_MarkupCompile.cache
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.g.resources
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.Properties.Resources.resources
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLo.2B592627.Up2Date
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.exe
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.pdb
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Client\obj\Debug\GamingLobby.Client.exe.config

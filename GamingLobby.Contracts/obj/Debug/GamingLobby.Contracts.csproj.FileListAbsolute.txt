@@ -1,0 +1,12 @@
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Contracts\GamingLobby.Contracts\bin\Debug\GamingLobby.Contracts.dll
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Contracts\GamingLobby.Contracts\bin\Debug\GamingLobby.Contracts.pdb
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Contracts\GamingLobby.Contracts\obj\Debug\GamingLobby.Contracts.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Contracts\GamingLobby.Contracts\obj\Debug\GamingLobby.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Contracts\GamingLobby.Contracts\obj\Debug\GamingLobby.Contracts.dll
+C:\Users\User\Desktop\Distributed computing\Assignment 1 personal\Mortals Arena\GamingLobby.Contracts\GamingLobby.Contracts\obj\Debug\GamingLobby.Contracts.pdb
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Contracts\bin\Debug\GamingLobby.Contracts.dll
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Contracts\bin\Debug\GamingLobby.Contracts.pdb
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Contracts\obj\Debug\GamingLobby.Contracts.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Contracts\obj\Debug\GamingLobby.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Contracts\obj\Debug\GamingLobby.Contracts.dll
+C:\Users\User\Desktop\Distributed computing\Trying duplex\Assignment1_ShahinReaza_19684736\Assignment1_ShahinReaza_19684736\Mortals Arena\GamingLobby.Contracts\obj\Debug\GamingLobby.Contracts.pdb
